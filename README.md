@@ -103,11 +103,6 @@ Contact {
 }
 ```
 
-## Deployment
-
-The application is deployed on [Render](https://render.com) and can be accessed at:
-
-[https://identity-reconciliation-api.onrender.com](https://identity-reconciliation-api.onrender.com)
 
 ## License
 
